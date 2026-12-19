@@ -1,0 +1,13 @@
+{
+  "name": "reading-progress-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal Reading Progress Tracker built with MongoDB, Express, React, and Node.js with JWT Authentication",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start"
+  }
+}
